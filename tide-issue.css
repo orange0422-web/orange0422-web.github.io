@@ -1,0 +1,76 @@
+/* Sea-blue editorial issue. Individual projects retain their own accent inks. */
+.tide-issue{--paper:#f3ecdf;--ink:#182d31;--muted:#4a605e;--rule:#386b70;--red:#086073;--line:#9ba8a1;--tide:#076d82;--tide-deep:#12454f;--tide-faint:#dbe8e1;--tide-paper:#f7eddb;--tide-display:"Arial Black","PingFang SC","Microsoft YaHei UI","Noto Sans CJK SC",system-ui,sans-serif}
+.tide-issue .mast{height:66px}
+.tide-issue .brand{font-family:var(--tide-display);font-weight:900;letter-spacing:-.11em;color:var(--tide-deep)}
+.tide-issue .mast-note{font-size:.78rem;letter-spacing:.15em}
+.tide-cover{position:relative;isolation:isolate;overflow:hidden;container-type:inline-size;height:clamp(520px,59vw,790px);margin-top:clamp(12px,1.65vw,25px);background:#f5ead9;border:1px solid #a2a69a}
+.tide-cover::after{content:"";position:absolute;z-index:12;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.72' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23g)' d='M0 0h140v140H0z'/%3E%3C/svg%3E");background-size:145px}
+.tide-cover figure{margin:0;position:absolute;overflow:hidden}
+.tide-cover figure img{width:100%;height:100%;display:block;object-fit:cover}
+.tide-coast{inset:41% 0 0 21%;background:#35899a;clip-path:polygon(14% 0,60% 0,60% 8%,100% 8%,100% 100%,0 100%,0 79%,9% 79%,9% 55%,0 55%,0 31%,14% 31%);z-index:2}
+.tide-coast img{object-position:50% 75%;filter:saturate(.84) contrast(1.1)}
+.tide-coast::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#003e60a0,transparent 65%);mix-blend-mode:multiply}
+.tide-ridge{inset:0 0 auto auto;width:25%;height:30%;z-index:4;border-left:clamp(4px,.7vw,10px) solid var(--tide-paper);border-bottom:clamp(4px,.7vw,10px) solid var(--tide-paper);background:#528c92}
+.tide-ridge img{filter:grayscale(.82) contrast(1.16);object-position:52% 37%;mix-blend-mode:multiply}
+.tide-sun{position:absolute;z-index:1;inset:11% 11% auto auto;width:42%;aspect-ratio:1;border-radius:50%;background:#93c4c5}
+.tide-grid{position:absolute;inset:6% 20% 7% 3%;z-index:1;background:repeating-linear-gradient(90deg,transparent 0 31px,#4d686838 31px 32px),repeating-linear-gradient(0deg,transparent 0 31px,#4d686838 31px 32px);mask-image:linear-gradient(125deg,transparent 3%,#000 37%,transparent 62%,#000 93%)}
+.tide-imprint{position:absolute;inset:3.8% auto auto 4.5%;z-index:7;display:flex;align-items:center;gap:clamp(11px,3vw,45px);color:#1d454a;font-weight:750}
+.tide-imprint-code{font:700 clamp(.63rem,1.1cqw,.88rem)/1.2 ui-monospace,monospace;letter-spacing:.2em}
+.tide-imprint-num{font:900 clamp(1.6rem,3.4cqw,3rem)/.9 var(--tide-display);color:var(--tide);letter-spacing:-.08em}
+.tide-imprint-num small{font:700 .36em/1 monospace;letter-spacing:.08em;margin-right:.34em}
+.tide-cross{position:relative;display:block;aspect-ratio:1;width:clamp(18px,2.6cqw,32px);border:1px solid #3f686a;border-radius:100%}
+.tide-cross::before,.tide-cross::after{content:"";position:absolute;inset:50% -30% auto;height:1px;background:#3f686a}
+.tide-cross::after{transform:rotate(90deg)}
+.tide-display{position:absolute;inset:14% auto auto 4.3%;z-index:6;display:grid;gap:0;margin:0;color:#075d70;font-family:var(--tide-display);font-size:clamp(108px,17cqw,218px);font-weight:950;letter-spacing:-.115em;line-height:.89;transform:rotate(-6deg);transform-origin:100% 60%;text-shadow:2px 2px #ebf1de}
+.tide-display span{display:block;white-space:nowrap}
+.tide-display span+span{margin-left:.13em}
+.tide-display i{font-size:.52em;font-style:normal;margin-left:.19em;color:#146f76}
+.tide-cover-copy{position:absolute;z-index:8;top:36%;right:5.5%;padding:clamp(9px,1.3vw,18px) clamp(12px,1.55vw,23px);background:#f8efdc;border-top:3px solid #0b6d7d;color:#173d43;transform:rotate(3deg);box-shadow:4px 5px 0 #194d4d27}
+.tide-cover-copy p{margin:0;font-size:clamp(1rem,1.95cqw,1.58rem);font-weight:850;letter-spacing:.04em}
+.tide-cover-copy span{font-size:clamp(.77rem,1.16cqw,.95rem);font-weight:600}
+.tide-still{z-index:7;bottom:5.8%;left:4.5%;width:24%;aspect-ratio:1.26;transform:rotate(-6deg);background:#f7eedf;border:clamp(5px,.88vw,12px) solid #f7eedf;box-shadow:5px 7px 0 #103e5050}
+.tide-still img{object-position:53% 40%;filter:saturate(.82) contrast(1.04)}
+.tide-still figcaption{position:absolute;bottom:0;left:0;background:#f7eedf;color:#1a4750;font:700 clamp(.57rem,.9cqw,.76rem)/1.2 ui-monospace,monospace;letter-spacing:.13em;padding:.33em .62em .21em 0}
+.tide-edge{position:absolute;z-index:5;bottom:0;left:0;width:12%;height:25%;background:repeating-linear-gradient(130deg,#126577 0 2px,#247e8a 2px 6px)}
+.tide-caption{position:absolute;z-index:8;bottom:3.1%;right:0;display:flex;align-items:center;gap:12px;padding:.5em .9em .5em 1.1em;background:#f3ecdf;color:#0e4d57;font-size:clamp(.72rem,1.13cqw,.94rem);font-weight:780;letter-spacing:.13em}
+.tide-caption i{width:1px;height:1.8em;background:#4d7777}
+.tide-caption small{font:600 .62em/1.3 monospace;letter-spacing:.16em}
+.tide-issue .edition-index{background:#145664;color:#fff7e4;border:0;border-bottom:4px solid #80aaa6}
+.tide-issue .edition-index a+a,.tide-issue .edition-index a:nth-child(n+3){border-color:#a9d0cb57}
+.tide-issue .edition-index a span,.tide-issue .edition-index a i{color:#badbd8}
+.tide-issue .edition-index a:hover{background:#1f6c78}
+.tide-issue .edition-index a:focus-visible{outline-color:#fff1d2}
+.tide-issue .section-index{background:#dce8e1;padding:.6rem .8rem;border-left:4px solid #0c6d80}
+.tide-issue .section-head h2,.tide-issue .profile-copy h2,.tide-issue .folio-end h2,.tide-issue .contact-paper h2{font-family:var(--tide-display);font-weight:880;letter-spacing:-.07em;color:#145664}
+.tide-issue .portrait-card{background:#dce7dc;border-color:#99aca3;box-shadow:5px 5px 0 #95aba16b}
+.tide-issue .portrait-frame{background:#e8e3cd;border-color:#a3ada0}
+.tide-issue .project-art{border:1px solid #96a8a1}
+.tide-issue .project-text{border-bottom-color:#779897}
+.tide-issue .project-text h3{font-family:var(--tide-display);font-weight:760;font-size:clamp(1.15rem,2vw,1.58rem);letter-spacing:-.032em}
+.tide-issue .work-filter button[aria-pressed=true]{background:#145664;border-color:#145664}
+.tide-issue .awards-only #awards{padding-inline:clamp(13px,3.5vw,44px);background:#e3ebe0}
+.tide-issue .contact-paper{background:#125564;color:#fff5df;padding:clamp(18px,4vw,45px);border-color:#609792}
+.tide-issue .contact-paper h2,.tide-issue .contact-paper .kicker,.tide-issue .contact-paper a:hover,.tide-issue .contact-paper address span{color:#fff5df}
+.tide-issue .contact-paper address p{border-color:#b0d2ca68}
+.edition-detail.tide-issue .edition-register{position:relative;background:var(--edition-dark);border-left:7px solid #469490;padding-inline:.9rem}
+.edition-detail.tide-issue .edition-register::before{content:"";position:absolute;bottom:0;left:0;width:38%;height:2px;background:repeating-linear-gradient(90deg,#c2d6cd 0 8px,transparent 8px 12px);opacity:.54}
+.edition-detail.tide-issue .detail-back{font-weight:660;text-decoration-color:#166d7a;text-decoration-thickness:1px}
+.edition-detail.tide-issue .detail-head:not(.travel-hero) h1{font-family:var(--tide-display);font-size:clamp(2.35rem,6.8vw,6.4rem);font-weight:880}
+.edition-detail.tide-issue .detail-footer{border-block-color:#769999}
+@media(max-width:780px){.tide-cover{height:clamp(472px,85vw,650px)}.tide-display{font-size:clamp(97px,22cqw,160px)}.tide-cover-copy{top:40%;right:4.4%}.tide-coast{inset:44% 0 0 14%}.tide-imprint{top:4.5%}.tide-still{width:29%}}
+@media(max-width:570px){.tide-issue .mast{height:58px}.tide-cover{height:clamp(457px,133cqw,565px)}.tide-display{font-size:clamp(83px,24cqw,125px);top:18%;left:6%}.tide-cover-copy{top:51%;right:5%;padding:.38em .65em}.tide-ridge{width:33%;height:26%}.tide-sun{top:17%;right:6%;width:48%}.tide-coast{inset:45% 0 0 0;clip-path:polygon(13% 0,66% 0,66% 11%,100% 11%,100% 100%,0 100%,0 26%,13% 26%)}.tide-still{width:39%;left:7%;bottom:8.6%}.tide-edge{width:16%;height:21%}.tide-caption{bottom:3%}}
+
+/* Cover lettering: a locally hosted subset for the title only. */
+@font-face{font-family:"Portfolio Hand";src:url("./media/cover-stock/portfolio-hand.woff") format("woff");font-weight:400;font-style:normal;font-display:swap}
+.tide-coast img{transform:rotate(180deg);object-position:center 46%;filter:saturate(.91) contrast(1.04)}
+.tide-ridge img{object-position:center 55%;filter:saturate(.67) contrast(1.1);mix-blend-mode:normal}
+.tide-still img{filter:saturate(.84) contrast(1.1);object-position:50% 45%}
+.tide-cover-copy{padding:clamp(12px,1.65vw,23px) clamp(15px,2.1vw,30px);transform:rotate(3deg)}
+.tide-cover-copy p{position:relative;font-family:"Portfolio Hand","KaiTi","Kaiti SC",serif;font-weight:400;font-size:clamp(21px,2.65cqw,43px);letter-spacing:.015em;line-height:1.23;white-space:nowrap;color:#104853}
+.tide-cover-copy p span{display:inline-block;font:inherit;font-size:1.19em;transform:rotate(-4deg);margin-right:.06em}
+.tide-cover-copy p::after{content:"";position:absolute;left:.12em;bottom:-.22em;width:2.5em;height:.12em;border-radius:55% 20% 70% 30%;background:#13808d;transform:rotate(-5deg);opacity:.82}
+@media(max-width:570px){.tide-cover-copy{padding:.58em .74em}.tide-cover-copy p{font-size:clamp(17px,5cqw,25px)}}
+
+/* Keep the teaching-aid thumbnail visible while the rest of the gallery loads. */
+#point-to-shape-card {scroll-margin-top:1rem}
+#point-to-shape-card .project-art {aspect-ratio:3 / 2}

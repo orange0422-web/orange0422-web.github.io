@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f0e6">
+<meta name="description" content="中药材热风烘干数学建模：热湿耦合、移动边界和全域含水达标判定。">
+<title>中药材热风烘干建模 · 纸上放映</title>
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../works.css"><link rel="stylesheet" href="./drying-model.css">
+<link rel="stylesheet" href="./edition-palette.css"><link rel="stylesheet" href="../tide-issue.css"></head>
+<body class="edition-detail tide-issue" data-edition="drying-model">
+<a class="skip" href="#main">跳到内容</a>
+<header class="mast shell"><a class="brand" href="../">JU ZI<span>.</span></a><span class="mast-note">纸上放映 / 作品详情</span><nav aria-label="站点导航"><a href="../#works">作品目录</a><a href="../#contact">联系</a></nav></header>
+<main class="detail shell dry" id="main">
+<div class="edition-register" aria-hidden="true"><span>纸上放映 / 作品卷</span><span>FIG. 07</span></div>
+<div class="dry-top"><a href="../#works">返回作品目录</a><span>技术实践 / 数学建模</span></div>
+<header class="dry-cover">
+  <div class="dry-title"><p class="dry-kicker">2026 · 全国大学生数学建模竞赛</p><h1>中药材<br>热风烘干建模</h1><p class="dry-deck">表面已经干了，怎么判断中心也干了？</p><p class="dry-paper">论文：《基于热湿耦合与收缩效应的药材烘干模型》</p><a class="dry-cta" href="#finding">看模型结果</a></div>
+  <figure class="dry-hero"><img src="../media/drying-model/radial-model.webp" width="1421" height="947" alt="论文模型图：将圆柱形药材沿中心到表面划分为多个径向控制体"><figcaption>论文原图 · 圆柱模型与径向划分</figcaption></figure>
+</header>
+
+<section class="dry-context" aria-labelledby="dry-context-title">
+ <div><p class="dry-kicker">问题背景</p><h2 id="dry-context-title">看不见内部，<br>怎么判断烘干终点？</h2></div>
+ <p>烘房能记录环境温湿度，却很难直接追踪药材内部每一处温度和含水量。表面直接接触热风，通常先升温、先失水；只看表面或空气温度，可能把内里仍然偏湿的药材判成烘干。模型要回答的是：从表面到中心如何变化，以及什么时候最湿的位置也能达标。</p>
+</section>
+
+<section class="dry-results" id="finding" aria-labelledby="dry-result-title">
+ <div class="dry-section-head"><div><p class="dry-kicker">仿真结果</p><h2 id="dry-result-title">温度先趋稳，水分还在迁移</h2></div><span>模型估计 · 非生产工艺参数</span></div>
+ <div class="dry-metrics">
+  <div><span>固定半径模型</span><p><strong>57.50</strong> 小时</p></div>
+  <div><span>收缩模型（含相应物性）</span><p><strong>51.10</strong> 小时</p></div>
+ </div>
+ <p>前 3 小时结束时，中心和表面的温差已缩小到约 <strong>0.12 ℃</strong>，但水分仍不均匀。论文把「所有位置的水分浓度都低于 <strong>0.15 kg/kg</strong>」作为停机标准。上方是两套模型各自的最早达标时刻，不是单独改变半径得到的对照。</p>
+ <div class="dry-figs">
+  <figure><a href="../media/drying-model/heatmaps.webp"><img src="../media/drying-model/heatmaps.webp" width="1421" height="640" alt="前 3 小时温度和水分浓度热力图：温度较早沿半径趋于均匀，水分梯度仍明显"></a><figcaption><strong>前 3 小时 · 温度与水分分布</strong><span>左图温度较早趋于平缓，右图的颜色分层仍然明显。</span><small>点击图表查看原尺寸</small></figcaption></figure>
+  <figure><a href="../media/drying-model/moisture-lines.webp"><img src="../media/drying-model/moisture-lines.webp" width="1421" height="942" alt="烘干期间的含水量曲线：真实表面下降最快，中心下降最慢"></a><figcaption><strong>长时烘干 · 中心与表面</strong><span>表面失水快，中心慢；停机时不能只看表面。</span><small>点击图表查看原尺寸</small></figcaption></figure>
+ </div>
+</section>
+
+<div class="dry-notes">
+ <section class="dry-note" aria-labelledby="dry-tech-title"><p class="dry-kicker">技术实现</p><h2 id="dry-tech-title">把半径上的变化算出来</h2><p>将药材近似为圆柱，沿半径用有限体积法离散传热与水分扩散，并在 Python（SciPy）中用隐式 BDF 积分求解。考虑收缩时，把变化的半径映射到固定的计算区间，再用最大含水量定位达标时刻。</p><ul class="dry-tags"><li>Python / SciPy · 数值求解</li><li>MATLAB · 绘图</li><li>LaTeX · 论文排版</li></ul></section>
+ <section class="dry-note dry-note-accent" aria-labelledby="dry-check-title"><p class="dry-kicker">模型验证</p><h2 id="dry-check-title">把尺寸和物性分开看</h2><p>用固定／收缩几何和两套物性组成四组数值对照，区分扩散距离与材料性质的影响。另用网格加密和水分收支核对，检查计算结果是否稳定、是否满足守恒。</p></section>
+</div>
+<div class="dry-award"><span>竞赛成果</span><strong>全国大学生数学建模竞赛 · 省级二等奖</strong></div>
+<div class="detail-footer"><a class="pill" href="../#works">返回作品目录</a><a href="./smart-travel.html">下一件：Smart Travel Assistant</a></div>
+</main>
+<footer class="shell footer"><span>纸上放映 / JU ZI</span><a href="../#contact">联系我</a></footer>
+</body></html>

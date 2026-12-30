@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>AutoSphere | Search Results</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="stylesheet" href="../original.css"><link rel="stylesheet" href="../catalog-preview.css"><script src="../catalog-preview.js" defer></script></head>
+<body class="site-canvas site-page-shell">
+<header class="site-navbar" data-site-navbar>
+<a class="site-logo" href="../index.html" aria-label="AutoSphere home">AutoSphere</a>
+<nav class="desktop-nav" aria-label="Primary navigation"><a href="../pages/search.html" data-nav-link>Search</a>
+<a href="../pages/add-car.html" data-nav-link>Add Car</a>
+<a href="../pages/register.html" data-nav-link>Register</a>
+<a href="../pages/login.html" data-nav-link>Login</a></nav>
+<button class="mobile-nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav" data-nav-toggle><span></span><span></span><span></span></button>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" data-mobile-nav><a href="../pages/search.html" data-nav-link>Search</a>
+<a href="../pages/add-car.html" data-nav-link>Add Car</a>
+<a href="../pages/register.html" data-nav-link>Register</a>
+<a href="../pages/login.html" data-nav-link>Login</a></nav>
+</header>
+<main class="member-page">
+  <section class="shell-container member-page__panel shell-card">
+    <div class="result-intro">
+      <h1>Search Results</h1>
+      <p>
+        Results are shown based on the model or year entered in the search page.
+      </p>
+
+      <p class="result-summary">
+        Search condition:
+        <span data-query-model>Any model</span>,
+        <span data-query-year>Any year</span>
+      </p>
+    </div>
+
+    <div class="result-list">
+      <template id="no-query">
+
+  <div class="result-empty-state">
+    <h2>Please enter a search condition</h2>
+    <p>You can search by model, year, or both.</p>
+    <a href="search.html" class="button button-primary effect-glare effect-electric">
+      Back to Search
+    </a>
+  </div>
+
+      </template><template id="no-results">
+
+        <div class="result-empty-state">
+          <h2>No matching cars found</h2>
+          <p>Please go back and try another model or year.</p>
+          <a href="search.html" class="button button-primary effect-glare effect-electric">
+            Search Again
+          </a>
+        </div>
+
+      </template><template id="result-card"><article class="result-card">
+  <div class="result-image-wrap">
+
+      <img data-photo
+        class="result-car-image"
+      >
+
+  </div>
+
+  <div class="result-card-body">
+    <h2>
+      <span data-title></span>
+    </h2>
+
+    <div class="result-meta">
+      <p><strong>Year:</strong> <span data-year></span></p>
+      <p><strong>Price:</strong> £<span data-price></span></p>
+      <p><strong>Location:</strong> <span data-location></span></p>
+
+
+        <p><strong>Fuel Type:</strong> <span data-fuel></span></p>
+
+    </div>
+
+    <div class="result-actions">
+      <a
+      data-detail
+        class="button button-primary effect-glare effect-electric"
+      >
+        View Details
+      </a>
+    </div>
+  </div>
+</article></template></div><div class="result-bottom-actions" data-more hidden>
+        <a href="search.html" class="button button-primary effect-glare effect-electric">
+          Back to Search
+        </a>
+      </div></section></main>
+  <footer class="site-footer">
+    <div class="footer-intro">
+      <a class="site-logo" href="../index.html">AutoSphere</a>
+      <p>Premium used cars presented with calmer browsing, stronger trust cues, and a more intentional showroom experience.</p>
+    </div>
+    <nav class="footer-group" aria-label="Browse links">
+      <h2>Browse</h2>
+      <a href="../pages/search.html">Search</a>
+      <a href="../index.html#inventory">Featured Cars</a>
+    </nav>
+    <nav class="footer-group" aria-label="Sell links">
+      <h2>Sell</h2>
+      <a href="../pages/add-car.html">Add Car</a>
+      <a href="../pages/register.html">Seller Account</a>
+    </nav>
+    <nav class="footer-group" aria-label="Account links">
+      <h2>Account</h2>
+      <a href="../pages/register.html">Register</a>
+      <a href="../pages/login.html">Login</a>
+    </nav>
+  </footer>
+
+  <script src="../preview.js"></script>
+</body>
+</html>

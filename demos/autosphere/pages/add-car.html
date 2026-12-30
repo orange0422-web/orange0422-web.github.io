@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>AutoSphere | Add Car</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="stylesheet" href="../original.css"></head>
+<body class="site-canvas site-page-shell">
+<header class="site-navbar" data-site-navbar>
+<a class="site-logo" href="../index.html" aria-label="AutoSphere home">AutoSphere</a>
+<nav class="desktop-nav" aria-label="Primary navigation"><a href="../pages/search.html" data-nav-link>Search</a>
+<a href="../pages/add-car.html" class="is-active" data-nav-link>Add Car</a>
+<a href="../pages/register.html" data-nav-link>Register</a>
+<a href="../pages/login.html" data-nav-link>Login</a></nav>
+<button class="mobile-nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav" data-nav-toggle><span></span><span></span><span></span></button>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" data-mobile-nav><a href="../pages/search.html" data-nav-link>Search</a>
+<a href="../pages/add-car.html" class="is-active" data-nav-link>Add Car</a>
+<a href="../pages/register.html" data-nav-link>Register</a>
+<a href="../pages/login.html" data-nav-link>Login</a></nav>
+</header>
+<main class="member-page">
+  <section class="shell-container member-page__panel shell-card">
+    <div class="add-car-intro">
+      <h1>Add Car</h1>
+      <p>
+        Use this page to add a new car listing. Please complete all required fields
+        so the vehicle can be displayed clearly and accurately in the system.
+      </p>
+    </div>
+
+    <form class="add-car-form" id="addCarForm" novalidate>
+      <div class="form-grid">
+        <div class="form-field">
+          <label for="color">Color</label>
+          <input disabled type="text" id="color" name="color" placeholder="e.g. Blue, Red">
+        </div>
+
+        <div class="form-field">
+          <label for="brand">Brand</label>
+          <input disabled type="text" id="brand" name="brand" placeholder="e.g. Toyota, Honda">
+        </div>
+
+        <div class="form-field">
+          <label for="model">Model</label>
+          <input disabled type="text" id="model" name="model" placeholder="e.g. Camry, Civic">
+        </div>
+
+        <div class="form-field">
+          <label for="year">Year</label>
+          <input disabled type="number" id="year" name="year" placeholder="e.g. 2022">
+        </div>
+
+        <div class="form-field">
+          <label for="price">Price (£)</label>
+          <input disabled type="number" id="price" name="price" placeholder="e.g. 20000">
+        </div>
+
+        <div class="form-field">
+          <label for="location">Location</label>
+          <input disabled type="text" id="location" name="location" placeholder="e.g. London">
+        </div>
+
+        <div class="form-field form-field--full">
+          <label for="image">Car Image</label>
+          <input disabled type="file" id="image" name="image" accept="image/*">
+        </div>
+
+        <div class="form-field form-field--full">
+          <label for="condition">Condition</label>
+          <input disabled type="text" id="condition" name="condition" placeholder="e.g. New, Used">
+        </div>
+
+        <div class="form-field">
+          <label for="mileage">Mileage</label>
+          <input disabled type="number" id="mileage" name="mileage" placeholder="e.g. 35000">
+        </div>
+
+        <div class="form-field">
+          <label for="fuel_type">Fuel Type</label>
+          <input disabled type="text" id="fuel_type" name="fuel_type" placeholder="e.g. Petrol, Hybrid, Electric">
+        </div>
+
+        <div class="form-field form-field--full">
+          <label for="transmission">Transmission</label>
+          <input disabled type="text" id="transmission" name="transmission" placeholder="e.g. Automatic, Manual">
+        </div>
+
+        <div class="form-field form-field--full">
+          <label for="description">Description</label>
+          <input disabled type="text" id="description" name="description" placeholder="e.g. Clean interior, full service history...">
+        </div>
+      </div>
+
+      <p class="form-message " id="formMessage" aria-live="polite">
+
+      </p>
+
+      <div class="form-actions">
+        <button disabled type="submit" class="button button-primary effect-glare effect-electric">
+          Submit
+        </button>
+      </div>
+    </form>
+  </section>
+</main>
+  <footer class="site-footer">
+    <div class="footer-intro">
+      <a class="site-logo" href="../index.html">AutoSphere</a>
+      <p>Premium used cars presented with calmer browsing, stronger trust cues, and a more intentional showroom experience.</p>
+    </div>
+    <nav class="footer-group" aria-label="Browse links">
+      <h2>Browse</h2>
+      <a href="../pages/search.html">Search</a>
+      <a href="../index.html#inventory">Featured Cars</a>
+    </nav>
+    <nav class="footer-group" aria-label="Sell links">
+      <h2>Sell</h2>
+      <a href="../pages/add-car.html">Add Car</a>
+      <a href="../pages/register.html">Seller Account</a>
+    </nav>
+    <nav class="footer-group" aria-label="Account links">
+      <h2>Account</h2>
+      <a href="../pages/register.html">Register</a>
+      <a href="../pages/login.html">Login</a>
+    </nav>
+  </footer>
+
+  <script src="../preview.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f4f0e6"><title>Smart Travel Assistant · 纸上放映</title><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../works.css"><link rel="stylesheet" href="./autosphere.css"><link rel="stylesheet" href="./smart-travel.css"><link rel="stylesheet" href="./edition-palette.css"><link rel="stylesheet" href="../tide-issue.css"></head>
+<body class="edition-detail tide-issue" data-edition="smart-travel"><a class="skip" href="#main">跳到内容</a><header class="mast shell"><a class="brand" href="../">JU ZI<span>.</span></a><span class="mast-note">纸上放映 / 作品详情</span><nav aria-label="站点导航"><a href="../#works">作品目录</a><a href="../#contact">联系</a></nav></header>
+<main class="detail shell auto-detail travel-case" id="main">
+<div class="edition-register" aria-hidden="true"><span>纸上放映 / 作品卷</span><span>FIG. 08</span></div>
+<header class="detail-head travel-hero"><div class="travel-hero-copy"><a class="detail-back" href="../#works">返回作品目录</a><p class="kicker">网页与交互设计</p><h1 lang="en"><span>Smart Travel</span><em>Assistant</em></h1><p class="auto-subtitle">智能旅游助手 · 网页设计</p><p class="travel-intro">从一句旅行需求，到可以按天查看的地图行程。</p><div class="travel-head-links"><a class="travel-jump" href="#travel-proof-title">查看运行截图</a><a class="travel-jump" href="#travel-guide">直接体验网页</a></div></div>
+<figure class="travel-atlas">
+<div class="travel-atlas-label"><span>TRAVEL NOTES</span><span>海南 · 行程示意</span></div>
+<svg viewBox="0 0 428 300" role="img" aria-label="从海口经过万宁到三亚的示意图，不是导航地图">
+  <defs><pattern id="travel-grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#295d70" stroke-width=".7" opacity=".23"/></pattern></defs>
+  <rect width="428" height="300" fill="url(#travel-grid)"/>
+  <g fill="none" stroke="#6a8e94" stroke-width="1.2" opacity=".58">
+    <path d="M-28 107C51 16 108-2 184 31s116 24 177-3 100 9 109 23"/>
+    <path d="M-30 124C37 42 108 12 174 47s112 28 173-1 107 0 123 26"/>
+    <path d="M-22 141C47 66 100 33 170 64s109 29 173 4 111-5 131 27"/>
+    <path d="M-22 157C52 85 102 52 170 84s104 31 172 7 109-16 132 26"/>
+    <path d="M-38 267C40 234 89 270 144 234s86-82 145-54 126 31 165-8"/>
+    <path d="M-41 284C38 255 94 289 151 252s83-77 144-52 114 29 163-10"/>
+    <path d="M-41 301C50 272 96 303 156 268s86-71 142-49 111 25 162-10"/>
+  </g>
+  <circle cx="92" cy="91" r="35" fill="#f4e4bf" opacity=".9"/>
+  <path d="M285 62C315 102 233 105 246 147s19 48-38 62c-23 6-71 27-90 48" fill="none" stroke="#f8f3e5" stroke-width="10" stroke-linecap="round"/>
+  <path d="M285 62C315 102 233 105 246 147s19 48-38 62c-23 6-71 27-90 48" fill="none" stroke="#913c30" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="6 7"/>
+  <g fill="#254b5b" stroke="#faf3e3" stroke-width="3.5">
+    <circle cx="285" cy="62" r="9"/><circle cx="246" cy="147" r="9"/><circle cx="118" cy="257" r="9"/>
+  </g>
+  <g fill="#234555" font-size="15" font-family="system-ui, sans-serif" font-weight="700">
+    <text x="305" y="63">海口</text><text x="269" y="150">万宁</text><text x="139" y="263">三亚</text>
+  </g>
+  <g transform="translate(373 228)" fill="none" stroke="#355561" stroke-width="1.2"><circle r="23"/><path d="M0-28V28M-28 0H28M0-17l5 17-5 17-5-17z" fill="#e6eee9"/></g>
+</svg>
+<figcaption><span>目的地探索</span><span>地图 × 行程</span></figcaption>
+</figure>
+</header>
+
+<dl class="auto-facts travel-story">
+  <div class="travel-story-context"><dt>问题背景</dt><dd>做一趟多日旅行，常常得在攻略、景点介绍和地图之间来回切换。知道想去哪儿还不够，还要判断时间够不够、会不会走太多、哪些地方适合放在同一天。</dd></div>
+  <div class="travel-story-idea"><dt>解决的问题</dt><dd>把不太好量化的需求变成可以确认的条件。比如「不想走太多路、想多拍照」，可以拆成单段步行上限、旅行节奏和拍照偏好。规划页把地点按天列出来，地图和行程卡片跟着日期切换，方便看当天去哪、怎么走。<span class="travel-keywords"><span>步行上限</span><span>旅行节奏</span><span>按天看地图</span></span></dd></div>
+  <div class="travel-story-progress"><dt>做到了哪一步</dt><dd>原型串起了需求解析、参数确认、景点探索和多日行程。用户能先确认预算、节奏等偏好，再浏览目的地；进到规划页后，可以按天查看景点在地图上的分布。下方用实际运行画面展示这套流程。</dd></div>
+  <div class="travel-story-stack"><dt>技术实现</dt><dd>Vite 和 JavaScript 搭建网页，高德 JS API 绘制地图和地点标记；FastAPI 接收自然语言输入，Pydantic 校验解析后的参数，SQLite 保存地点与行程数据。<span class="travel-keywords"><span>Vite</span><span>FastAPI</span><span>SQLite</span><span>高德 JS API</span></span></dd></div>
+</dl>
+<section class="travel-proof" aria-labelledby="travel-proof-title">
+  <p class="kicker">项目实拍</p><h2 id="travel-proof-title">原型运行截图</h2>
+  <div class="travel-figures">
+    <div class="travel-feature"><figure><div class="travel-image"><img src="../media/travel-interface-map.webp" width="1800" height="1008" loading="lazy" alt="海南五日行程的高德底图和编号景点，右侧是按天切换的行程卡片"></div><figcaption><strong>地图行程 · 左边看位置，右边按天看安排</strong><span>以海南五日行程为例，左侧用编号标出景点，右侧按天排列海口、万宁和三亚的行程。</span></figcaption></figure></div>
+    <figure><div class="travel-image"><img src="../media/travel-interface-home.webp" width="1800" height="1197" loading="lazy" alt="智能旅游助手首页，蓝色天空与路标背景，中间是旅行需求输入框"></div><figcaption><strong>首页 · 用一句话描述想怎么玩</strong><span>把目的地、天数、预算和偏好放进同一个入口，也可以向下浏览目的地。</span></figcaption></figure><figure><div class="travel-image"><img src="../media/travel-interface-explore.webp" width="1800" height="1143" loading="lazy" alt="探索下一站页面，展示海南海岸与云南雪山等目的地卡片"></div><figcaption><strong>目的地探索 · 从省份进入城市与景点</strong><span>以海岛、雪山等图片作入口。进入省份后，可以继续看城市和景点详情。</span></figcaption></figure><figure><div class="travel-image"><img src="../media/travel-original-ai.webp" width="1382" height="584" loading="lazy" alt="本地原型的 AI 参数确认卡片，列出步行意愿、单段步行时长、预算及拍照偏好"></div><figcaption><strong>AI 解析 · 先确认偏好，再进入规划</strong><span>不想多走路，可以具体成单段步行时长；预算和旅行节奏也会列出来，方便确认。</span></figcaption></figure><figure><div class="travel-image"><img src="../media/travel-interface-weather.webp" width="1134" height="1100" loading="lazy" alt="示例天气面板显示阵雨、温度、降雨概率及雨天规划建议"></div><figcaption><strong>天气与路线 · 按天查看规划建议</strong><span>用示例天气说明：遇到阵雨时，优先考虑室内地点，并提示交通时间可能增加。</span></figcaption></figure>
+  </div>
+</section>
+<section class="travel-guide" id="travel-guide" aria-labelledby="travel-guide-title">
+  <div><p class="kicker">轻量体验</p><h2 id="travel-guide-title">想动手试试？</h2>
+  <p>推荐直接打开海南示例：查看原型地图截图，再切换右侧日期，体验分日行程。想先看看原来的网页，也可以从首页一路浏览到目的地卡片。</p></div>
+  <div class="travel-actions">
+    <a class="travel-action travel-action-primary" href="../demos/smart-travel/planner.html?portfolio-preview=map"><strong>体验示例行程</strong><span>直接进入海南五日行程</span></a>
+    <a class="travel-action travel-action-secondary" href="../demos/smart-travel/?portfolio-preview=home"><strong>浏览原版网页</strong><span>从首页探索目的地</span></a>
+  </div>
+</section>
+<div class="detail-footer"><a class="pill" href="../#works">返回作品目录</a><a href="./point-to-shape.html">下一件：POINT TO SHAPE 2.0</a></div></main><footer class="shell footer"><span>纸上放映 / JU ZI</span><a href="../#contact">联系我</a></footer></body></html>

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>路线优化工作台</title><link rel="stylesheet" href="/optimization/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header><div><p class="eyebrow">TRAVEL ASSISTANT</p><h1>路线优化工作台</h1></div><span id="mode" class="notice">仿真测试数据</span></header>
+    <section class="status" id="status"></section>
+    <section class="panel input-panel"><h2>规划输入</h2><form id="form">
+      <label>目的地<input name="destination" value="海口"></label><label>预算（元）<input name="budget" type="number" value="2500" min="1"></label>
+      <label>天数<input name="days" type="number" value="3" min="1" max="7"></label><label>开始日期<input name="start_date" type="date"></label>
+      <label>人数<input name="people" type="number" value="1" min="1"></label><label>节奏<select name="pace"><option>normal</option><option>slow</option><option>compact</option></select></label>
+      <label>最大步行分钟/日<input name="walk_day" type="number" value="120"></label><label>单段最大步行分钟<input name="walk_single" type="number" value="30"></label>
+      <label class="check"><input name="weather" type="checkbox" checked> 使用天气</label><label class="check"><input name="ai" type="checkbox"> 请求AI审查</label>
+      <button id="submit" type="submit">生成预览</button>
+    </form><p id="error" class="error" role="alert"></p></section>
+    <section class="panel"><div class="section-head"><h2>候选地点</h2><span id="candidate-note"></span></div><div id="candidates" class="candidate-grid"></div></section>
+    <section class="panel"><div class="section-head"><h2>方案结果</h2><span id="run"></span></div><div id="plans" class="plans"></div></section>
+  </main><script src="/optimization/app.js"></script>
+</body></html>

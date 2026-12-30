@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f0e6">
+<meta name="description" content="POINT TO SHAPE 2.0：用按键、九宫格灯和电脑几何题组成的纸壳教具原型。">
+<title>POINT TO SHAPE 2.0 · 纸上放映</title>
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../works.css"><link rel="stylesheet" href="./point-to-shape.css">
+<link rel="stylesheet" href="./edition-palette.css"><link rel="stylesheet" href="../tide-issue.css"></head>
+<body class="edition-detail tide-issue" data-edition="point-to-shape">
+<a class="skip" href="#main">跳到内容</a>
+<header class="mast shell"><a class="brand" href="../">JU ZI<span>.</span></a><span class="mast-note">纸上放映 / 作品详情</span><nav aria-label="站点导航"><a href="../#works">作品目录</a><a href="../#contact">联系</a></nav></header>
+<main class="detail shell pts" id="main">
+<div class="edition-register" aria-hidden="true"><span>纸上放映 / 作品卷</span><span>FIG. 09</span></div>
+<div class="pts-top"><a href="../#works">返回作品目录</a><span>教学用具实体交互</span></div>
+<header class="pts-cover">
+ <div class="pts-title"><p class="pts-kicker"><span class="pts-flag">原型笔记</span> 几何学习教具</p><h1 lang="en">POINT TO<br>SHAPE <span>2.0</span></h1><p class="pts-deck">按下一组点，<br>把脑中的形状点亮。</p><p class="pts-sub">电脑出题，实体九宫格作答。灯光、声音和计时把选择变成看得见的反馈。</p><a class="pts-button" href="#photos">看纸壳 Demo 实拍</a></div>
+ <figure class="pts-hero"><img src="../media/point-to-shape/product-display.jpg" width="1536" height="1024" alt="纸壳教具产品展示图，上方是彩色九宫格灯与蜂鸣器，斜面是蓝色数字薄膜按键"><figcaption><strong>纸壳教具产品图</strong><span>外观展示</span></figcaption></figure>
+</header>
+<section class="pts-idea" aria-labelledby="pts-idea-title">
+ <div><p class="pts-kicker">创作理念</p><h2 id="pts-idea-title">不是选一个图形，<br>是自己找出它的点。</h2></div>
+ <div><p>给小学阶段的几何入门做一件可以动手操作的教具。比如遇到三角形或对称图案题，不直接从几个图形里选答案，而是先想清楚顶点在哪里，再用手把它们一个个点亮。</p><p>数字键和九宫格灯按相同的位置排列：按哪个数，对应的位置就会有反馈。孩子不用在纸上另画一遍，也能马上看到自己选了哪些点；计时用来观察完成一道题的节奏。</p></div>
+</section>
+<section class="pts-flow" aria-labelledby="pts-flow-title">
+ <div class="pts-section-head"><h2 id="pts-flow-title">一道题怎么做</h2><span>电脑出题 × 实体作答</span></div>
+ <ol>
+  <li><span class="pts-step">看题</span><p>电脑显示几何任务，先判断需要选哪些格点。</p></li>
+  <li><span class="pts-step">选点</span><p>按薄膜键盘的 1–9，点亮或取消对应的 LED。可以在确认前改选。</p></li>
+  <li><span class="pts-step">确认</span><p>按键确认后由程序判题；蜂鸣器提示结果，面板数码管显示用时。</p></li>
+ </ol>
+</section>
+<div class="pts-notes">
+ <section class="pts-note pts-note-dark" aria-labelledby="pts-tech-title"><p class="pts-kicker">技术实现</p><h2 id="pts-tech-title">屏幕和装置怎么配合</h2><p><strong>电脑端</strong>用 Python / Tkinter 显示题目、记录选点并判题，通过 pySerial 和 Arduino 通信。</p><p><strong>装置端</strong>由 Arduino Uno 读取矩阵键盘，把键值发给电脑，再按返回的状态更新九宫格 LED、计时数码管和蜂鸣器。</p></section>
+ <section class="pts-note" aria-labelledby="pts-materials-title"><p class="pts-kicker">材料与元件</p><h2 id="pts-materials-title">从一只纸壳做起</h2><dl><div><dt>外壳</dt><dd>纸板折成斜面盒体，顶面布置九宫格，斜面安放键盘与数码管。</dd></div><div><dt>操作与反馈</dt><dd>4×4 薄膜矩阵键盘、9 颗 LED、四位数码管、蜂鸣器。</dd></div><div><dt>控制与连接</dt><dd>Arduino Uno、面包板、限流电阻、跳线和 USB 数据线。</dd></div></dl></section>
+</div>
+<section class="pts-photos pts-technical" aria-labelledby="pts-technical-title">
+ <div class="pts-section-head"><h2 id="pts-technical-title">电脑端与电路设计</h2><span>点击图片可查看大图</span></div>
+ <div class="pts-tech-figs">
+  <figure><a href="../media/point-to-shape/computer-interface.png"><img src="../media/point-to-shape/computer-interface.png" width="895" height="1007" loading="lazy" alt="电脑端几何练习界面，选择 1、5、6 三个点后，九宫格中显示钝角三角形"></a><figcaption><strong>电脑端运行界面</strong><span>以钝角三角形题为例：选中的格点与连线会同步显示在屏幕上。</span></figcaption></figure>
+  <figure><a href="../media/point-to-shape/fritzing-wiring.png"><img src="../media/point-to-shape/fritzing-wiring.png" width="1588" height="813" loading="lazy" alt="Fritzing 接线图：Arduino Uno 连接矩阵薄膜键盘、面包板上的九颗 LED、四位数码管和蜂鸣器"></a><figcaption><strong>Fritzing 接线图</strong><span>展示薄膜键盘、LED、TM1637 计时数码管和蜂鸣器与 Arduino Uno 的连接。</span></figcaption></figure>
+ </div>
+</section>
+<section class="pts-photos" id="photos" aria-labelledby="pts-photos-title">
+ <div class="pts-section-head"><h2 id="pts-photos-title">纸壳 Demo 实拍</h2><span>点击图片可查看大图</span></div>
+ <div class="pts-photo-grid">
+  <figure><a href="../media/point-to-shape/side.webp"><img src="../media/point-to-shape/side.webp" width="1080" height="1440" loading="lazy" alt="纸壳装置的斜侧面，同时看得到九宫格、按键和数码管"></a><figcaption><strong>装置侧面</strong><span>顶面看灯，斜面操作和读数。</span></figcaption></figure>
+  <figure><a href="../media/point-to-shape/inside.webp"><img src="../media/point-to-shape/inside.webp" width="1440" height="1080" loading="lazy" alt="桌上展开的面包板、跳线、Arduino、LED 与薄膜键盘"></a><figcaption><strong>内部电路</strong><span>装壳前的接线与按键调试实拍。</span></figcaption></figure>
+ </div>
+</section>
+<section class="pts-next" aria-labelledby="pts-next-title">
+ <p class="pts-kicker">当前状态</p><h2 id="pts-next-title">这是纸壳 Demo，不是成品。</h2><p>这一版用纸板快速搭出可操作的形态，重点是展示出题、选点、判题和反馈。下一版会考虑用 3D 打印制作外壳，让边角更圆润、按键和提示更易读，并把内部线路收整好。</p>
+</section>
+<div class="detail-footer"><a class="pill" href="../#works">返回作品目录</a><a href="./light-show.html">下一件：《光启良辰》</a></div>
+</main>
+<footer class="shell footer"><span>纸上放映 / JU ZI</span><a href="../#contact">联系我</a></footer>
+</body>
+</html>

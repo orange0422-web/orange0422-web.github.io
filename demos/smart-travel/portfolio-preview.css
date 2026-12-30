@@ -1,0 +1,26 @@
+/* Opaque reading surfaces on the original travel demo; decorative cards are untouched. */
+.detail-layer .detail-sheet,.planner-overlay .planner-modal-card,.planner-overlay .history-drawer,.home-history-overlay .home-history-drawer{
+  background:#f8faf9;
+  background-image:none;
+  -webkit-backdrop-filter:none;
+  backdrop-filter:none;
+}
+.detail-layer .detail-backdrop,.planner-overlay .planner-overlay-backdrop,.home-history-overlay .home-history-backdrop{background:rgba(27,39,46,.45)}
+.planner-overlay .final-check-modal{
+  max-height:calc(100dvh - 36px);overflow:auto;overscroll-behavior:contain;box-sizing:border-box;
+  background:#f7fafb;border:1px solid #ccd9df;border-radius:27px;box-shadow:0 24px 72px rgba(39,55,66,.34);
+}
+.planner-overlay .final-check-trip{background:#fff;border-color:#dbe5eb}
+.planner-overlay .final-check-date div,.planner-overlay .final-check-counts div,.planner-overlay .final-check-note{background:#edf2f5}
+html .portfolio-demo-tip{
+  position:fixed;left:clamp(.65rem,2vw,1.4rem);bottom:max(.65rem,env(safe-area-inset-bottom));
+  width:max-content;max-width:min(25rem,calc(100vw - 1.3rem));display:flex;align-items:center;
+  gap:.65rem;z-index:40;padding:.48rem .48rem .48rem .85rem;
+  background:#f7fafb;color:#253e4c;border:1px solid #92aebb;border-radius:.75rem;
+  box-shadow:0 .3rem 1.2rem rgba(24,55,75,.2);font:500 .9rem/1.45 system-ui,sans-serif;text-align:left
+}
+.portfolio-demo-tip strong{display:block;color:#365b73;font-size:.8rem}
+.portfolio-demo-tip button{font:inherit;color:#25465a;background:#e7eef2;border:1px solid #afc3cd;border-radius:.45rem;min-width:3rem;min-height:2.75rem;cursor:pointer}
+.portfolio-demo-tip button:focus-visible{outline:2px solid #1f5e82;outline-offset:2px}
+
+.portfolio-map-capture{width:100%;height:100%;display:block;object-fit:cover;object-position:left center;pointer-events:none}.amap-planner-canvas:has(.portfolio-map-capture){background:#a8c9ed;overflow:hidden}.amap-planner-canvas:has(.portfolio-map-capture) .amap-controls{display:none}

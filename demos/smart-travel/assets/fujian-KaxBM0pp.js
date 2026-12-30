@@ -1,0 +1,1 @@
+var e=`/demos/smart-travel/assets/hainan-DZNyNi47.jpg`,t=`/demos/smart-travel/assets/yunnan-B10g4IbL.jpg`,n=`/demos/smart-travel/assets/sichuan-Dkwc82nJ.jpg`,r=`/demos/smart-travel/assets/hunan-CYeHPrju.jpg`,i=`/demos/smart-travel/assets/guangxi-Cx2JXUck.jpg`,a=`/demos/smart-travel/assets/fujian-DsGztBlM.jpg`;export{t as a,n as i,i as n,e as o,r,a as t};

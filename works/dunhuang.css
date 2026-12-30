@@ -1,0 +1,36 @@
+.dun-case{--ink:#263d38;--jade:#284a42;--ember:#9b452c;--gold:#edc989;--edge:#bba88c;color:var(--ink)}
+.dun-back{display:inline-block;margin:1rem 0 .8rem;color:var(--jade);text-underline-offset:4px}
+.dun-cover{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:clamp(1rem,4vw,3.2rem);padding:clamp(1.2rem,4.4vw,3.2rem);background:radial-gradient(ellipse at 75% 35%,#486250,transparent 60%),#233e36;color:#fff7e2;border:1px solid #536a50;border-top:4px solid #c49453}
+.dun-kicker{color:var(--gold);font-size:.9rem;font-weight:700;letter-spacing:.14em;margin:0 0 1rem}
+.dun-title h1{font-family:"Noto Serif SC","Songti SC",SimSun,serif;font-size:clamp(2rem,4.9vw,4.6rem);line-height:1.13;letter-spacing:.028em;color:#fff4d9;margin:0 0 1.05rem}
+.dun-title h1 span{display:block;font-family:Georgia,"Songti SC",serif;letter-spacing:.09em;color:#ebc88d;font-size:clamp(1rem,2.1vw,1.7rem);margin-bottom:.62rem}
+.dun-deck{font-size:1.02rem;line-height:1.7;color:#e9e8d4;margin:.15rem 0 .85rem}
+.dun-meta{display:flex;flex-wrap:wrap;gap:.45rem;margin:0 0 1.15rem}
+.dun-meta span{border:1px solid #c8a876;color:#ffe6b3;padding:.23rem .52rem;font-size:.86rem}
+.dun-cta{display:inline-flex;align-items:center;justify-content:center;min-height:2.7rem;background:#e7c385;color:#2f3327;padding:.35rem .9rem;font-weight:750;text-decoration:none;}
+.dun-cta:hover{background:#ffe2a6}
+.dun-cta:focus-visible{outline:2px solid white;outline-offset:3px}
+.dun-art{margin:0;border:1px solid #b9966c;background:#e3ca96;padding:.55rem;transform:rotate(-1deg);box-shadow:.42rem .45rem 0 #152f28}
+.dun-art img{width:100%;height:auto;display:block}
+.dun-art figcaption{line-height:1.3;margin:.5rem .1rem .12rem;color:#4c402e;font-size:.875rem;font-weight:680}
+.dun-film,.dun-gallery{margin:clamp(1.6rem,4vw,3.3rem) 0;scroll-margin-top:1rem}
+.dun-heading{display:flex;align-items:baseline;justify-content:space-between;gap:.45rem 1rem;flex-wrap:wrap;border-bottom:1px solid var(--edge);margin-bottom:.75rem}
+.dun-heading h2{font-size:clamp(1.42rem,3vw,2.05rem);margin:.15rem 0 .55rem}
+.dun-heading p{color:#6f4935;font-size:.91rem;margin:0 0 .55rem}
+.dun-film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#1a2522;border:1px solid #534b39}
+.dun-notes{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:1rem}
+.dun-note{padding:clamp(1rem,2.7vw,1.8rem);border:1px solid #bead90;background:#f6eedc}
+.dun-note h2{font-family:"Noto Serif SC","Songti SC",SimSun,serif;font-size:1.35rem;margin:0 0 .55rem}
+.dun-note p{margin:0;line-height:1.72;color:inherit}
+.dun-idea{background:#9f4931;color:#fff5e0;border-color:#944630}
+.dun-frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.85rem}
+.dun-frames figure{margin:0;border:1px solid var(--edge);background:#fbf5e7;padding:.52rem}
+.dun-frames img{display:block;width:100%;height:auto}
+.dun-frames figcaption{display:grid;gap:.15rem;padding:.5rem .27rem .22rem;line-height:1.55;font-size:.92rem}
+.dun-frames strong{color:var(--ember);font-size:1.08rem}
+.dun-award{display:grid;gap:.5rem;padding:clamp(1rem,2.6vw,1.8rem);border:1px solid #a9916b;border-left:5px solid #a16b42;background:#eee0c4;margin:2rem 0}
+.dun-award span{font-size:.9rem;color:#6a4e32}
+.dun-award h2{font-size:clamp(1.05rem,2.3vw,1.4rem);margin:0}
+.dun-award strong{color:#8a3728}
+.dun-award small{font-size:.86rem}
+@media(max-width:690px){.dun-cover,.dun-notes,.dun-frames{grid-template-columns:1fr}.dun-break{display:none}.dun-art{transform:none}.dun-title h1{font-size:clamp(2rem,9vw,3.7rem)}}
